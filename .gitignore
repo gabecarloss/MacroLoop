@@ -1,0 +1,6 @@
+# Binario gerado pelo build.cmd
+*.exe
+*.pdb
+
+# Gravacao pessoal de cada usuario
+gravacao.txt
